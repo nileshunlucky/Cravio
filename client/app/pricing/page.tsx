@@ -17,7 +17,7 @@ declare global {
   }
 }
 
-const API_URL = "https://richacle.onrender.com/api/subscription/create-razorpay";
+const API_URL = "https://api.richacle.com/api/subscription/create-razorpay";
 
 const features = [
   "Upto 1000 trade signals",
